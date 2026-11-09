@@ -29,7 +29,7 @@ BootStudio is an Android application for managing and customizing boot animation
 - ✅ Magisk
 - ✅ KernelSU/KernelSuNext
 - ✅ Apatch
-- ❌ Samsung devices
+- ❌ Devices using `qmg` bootanimation file format like stock Samsung devices on One UI
 
 ## Recovery
 
